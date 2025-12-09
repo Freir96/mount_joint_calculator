@@ -1,9 +1,6 @@
 
-Documentation: The repository must include a README file with clear instructions on:
-How to setup and run the application.
-How to execute the test suite to verify the results
-Public methods must have concise documentation.
-
+# Solar Panel Calculator
+The repository contains a simple application that calculates valid positions for mounts and joints for a given set of solar panels.
 
 ## How to run the application
 
